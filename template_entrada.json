@@ -1,0 +1,54 @@
+{
+  "_comentario": "TEMPLATE PARA ESTUDIANTES - Copia este formato para agregar nuevas entradas",
+  "_instrucciones": [
+    "1. Copia el objeto de abajo (desde { hasta })",
+    "2. Pégalo al final de la lista 'traducciones' en diccionario.json",
+    "3. No olvides agregar una coma antes si no es la primera entrada",
+    "4. Reemplaza los valores de ejemplo con tu traducción",
+    "5. Actualiza el total_entradas en metadata",
+    "6. Actualiza la fecha en ultima_actualizacion"
+  ],
+  
+  "entrada_ejemplo": {
+    "espanol": "[PALABRA O FRASE EN ESPAÑOL]",
+    "kachiquel": "[TRADUCCIÓN EN KACHIQUEL]",
+    "categoria": "[sustantivo|adjetivo|verbo|frase_saludo|frase_cortesia|frase_accion|frase_pregunta|numero|color|familia|tiempo|lugar]",
+    "ejemplo": "[EJEMPLO DE USO - Frase en español - Frase en kachiquel]"
+  },
+  
+  "ejemplos_reales": [
+    {
+      "espanol": "libro",
+      "kachiquel": "wuj",
+      "categoria": "sustantivo",
+      "ejemplo": "Leo un libro - Kinsik'ij jun wuj"
+    },
+    {
+      "espanol": "¿Cómo te llamas?",
+      "kachiquel": "¿Achike abi'?",
+      "categoria": "frase_pregunta",
+      "ejemplo": "¿Cómo te llamas, niño? - ¿Achike abi', ak'wal?"
+    },
+    {
+      "espanol": "rojo",
+      "kachiquel": "kaq",
+      "categoria": "color",
+      "ejemplo": "La flor es roja - Ri kotzij kaq"
+    }
+  ],
+  
+  "categorias_disponibles": {
+    "sustantivo": "Nombres de personas, lugares, cosas",
+    "adjetivo": "Palabras que describen características",
+    "verbo": "Acciones",
+    "frase_saludo": "Saludos y despedidas",
+    "frase_cortesia": "Expresiones de cortesía",
+    "frase_accion": "Frases de acciones cotidianas",
+    "frase_pregunta": "Preguntas comunes",
+    "numero": "Números",
+    "color": "Colores",
+    "familia": "Términos familiares",
+    "tiempo": "Expresiones de tiempo",
+    "lugar": "Lugares y ubicaciones"
+  }
+}
