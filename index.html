@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traductor Español-Kachiquel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Traductor Español-Kachiquel</h1>
+            <p class="subtitle">Traductor bidireccional para preservar el idioma maya Kachiquel</p>
+        </header>
+
+        <main>
+            <div class="translator-card">
+                <!-- Selector de dirección de traducción -->
+                <div class="direction-selector">
+                    <label for="translation-direction">Dirección de traducción:</label>
+                    <select id="translation-direction" class="direction-select">
+                        <option value="es-kaq">Español → Kachiquel</option>
+                        <option value="kaq-es">Kachiquel → Español</option>
+                    </select>
+                </div>
+
+                <!-- Área de entrada de texto -->
+                <div class="input-section">
+                    <label for="input-text" id="input-label">Texto en español:</label>
+                    <textarea 
+                        id="input-text" 
+                        class="text-input" 
+                        placeholder="Escribe aquí el texto a traducir..."
+                        rows="4"
+                    ></textarea>
+                </div>
+
+                <!-- Botón de traducción -->
+                <div class="action-section">
+                    <button id="translate-btn" class="translate-button">
+                        <span class="button-text">Traducir</span>
+                        <span class="button-icon">🔄</span>
+                    </button>
+                    <button id="clear-btn" class="clear-button">
+                        Limpiar
+                    </button>
+                </div>
+
+                <!-- Área de resultados -->
+                <div class="results-section">
+                    <label id="output-label">Traducción en kachiquel:</label>
+                    <div id="translation-result" class="translation-output">
+                        <p class="placeholder-text">La traducción aparecerá aquí...</p>
+                    </div>
+                </div>
+
+                <!-- Información adicional -->
+                <div class="info-section">
+                    <div class="word-count">
+                        <span id="word-count">Palabras en diccionario: <span id="dictionary-count">0</span></span>
+                    </div>
+                    <div class="search-info">
+                        <small id="search-status"></small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sección de ayuda -->
+            <div class="help-section">
+                <details class="help-details">
+                    <summary>¿Cómo usar el traductor?</summary>
+                    <div class="help-content">
+                        <ol>
+                            <li>Selecciona la dirección de traducción (Español → Kachiquel o Kachiquel → Español)</li>
+                            <li>Escribe el texto que deseas traducir en el área de texto</li>
+                            <li>Haz clic en el botón "Traducir"</li>
+                            <li>La traducción aparecerá en el área de resultados</li>
+                        </ol>
+                        <p><strong>Nota:</strong> El traductor busca coincidencias exactas y parciales en el diccionario. Si no encuentra una traducción, te sugerirá palabras similares.</p>
+                    </div>
+                </details>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Traductor Español-Kachiquel | Preservando el idioma maya</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

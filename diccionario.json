@@ -1,0 +1,119 @@
+{
+  "metadata": {
+    "version": "2.0.0",
+    "total_entradas": 17,
+    "total_palabras": 5,
+    "total_frases": 12,
+    "ultima_actualizacion": "19-08-2025",
+    "descripcion": "Diccionario español-kachiquel con palabras y frases completas para el traductor web",
+    "autor": "Traductor Kachiquel Project",
+    "idiomas": {
+      "origen": "español",
+      "destino": "kachiquel"
+    }
+  },
+  "traducciones": [
+    {
+      "espanol": "agua",
+      "kachiquel": "ya'",
+      "categoria": "sustantivo",
+      "ejemplo": "El agua está fría - Ya' itzel"
+    },
+    {
+      "espanol": "casa",
+      "kachiquel": "jay",
+      "categoria": "sustantivo",
+      "ejemplo": "Mi casa es grande - Nujay nïm"
+    },
+    {
+      "espanol": "sol",
+      "kachiquel": "q'ij",
+      "categoria": "sustantivo",
+      "ejemplo": "El sol brilla - Ri q'ij katzij"
+    },
+    {
+      "espanol": "madre",
+      "kachiquel": "nan",
+      "categoria": "sustantivo",
+      "ejemplo": "Mi madre cocina - Nunan kub'än wa"
+    },
+    {
+      "espanol": "bueno",
+      "kachiquel": "utz",
+      "categoria": "adjetivo",
+      "ejemplo": "Está bueno - Utz"
+    },
+    {
+      "espanol": "¿Cómo estás?",
+      "kachiquel": "¿La utz awach?",
+      "categoria": "frase_saludo",
+      "ejemplo": "¿Cómo estás hoy? - ¿La utz awach wakami?"
+    },
+    {
+      "espanol": "Buenos días",
+      "kachiquel": "Saqarik",
+      "categoria": "frase_saludo",
+      "ejemplo": "Buenos días, amigo - Saqarik, wachalal"
+    },
+    {
+      "espanol": "Buenas tardes",
+      "kachiquel": "Xaq aq'ab'al",
+      "categoria": "frase_saludo",
+      "ejemplo": "Buenas tardes a todos - Xaq aq'ab'al chiwäch konojel"
+    },
+    {
+      "espanol": "Gracias",
+      "kachiquel": "Maltyox",
+      "categoria": "frase_cortesia",
+      "ejemplo": "Muchas gracias - Maltyox chi rij"
+    },
+    {
+      "espanol": "Por favor",
+      "kachiquel": "Utz awach",
+      "categoria": "frase_cortesia",
+      "ejemplo": "Ayúdame, por favor - Tob'ana', utz awach"
+    },
+    {
+      "espanol": "De nada",
+      "kachiquel": "Majun ta rub'eyal",
+      "categoria": "frase_cortesia",
+      "ejemplo": "De nada, amigo - Majun ta rub'eyal, wachalal"
+    },
+    {
+      "espanol": "Voy a casa",
+      "kachiquel": "Kinb'e pa jay",
+      "categoria": "frase_accion",
+      "ejemplo": "Voy a casa ahora - Kinb'e pa jay wakami"
+    },
+    {
+      "espanol": "Tengo hambre",
+      "kachiquel": "Numic",
+      "categoria": "frase_accion",
+      "ejemplo": "Tengo mucha hambre - Nïm numic"
+    },
+    {
+      "espanol": "Estoy bien",
+      "kachiquel": "In utz",
+      "categoria": "frase_accion",
+      "ejemplo": "Estoy muy bien - In utz rïn"
+    },
+    {
+      "espanol": "¿Dónde está?",
+      "kachiquel": "¿Akuchi' k'o wi?",
+      "categoria": "frase_pregunta",
+      "ejemplo": "¿Dónde está mi casa? - ¿Akuchi' k'o wi nujay?"
+    },
+    {
+      "espanol": "¿Qué hora es?",
+      "kachiquel": "¿Janipe ramaj?",
+      "categoria": "frase_pregunta",
+      "ejemplo": "¿Qué hora es ahora? - ¿Janipe ramaj wakami?"
+    },
+    {
+      "espanol": "¿Cómo te llamas?",
+      "kachiquel": "¿Achike rab'i'?",
+      "categoria": "frase_pregunta",
+      "ejemplo": "¿Cómo te llamas tú? - ¿Achike rab'i' rat?"
+    }
+  ]
+}
